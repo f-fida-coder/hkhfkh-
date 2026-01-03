@@ -1,0 +1,1 @@
+import{x as o,y as a,z as t,A as c,m as u}from"./CUdmouDE.js";function f(e){t===null&&o(),c&&t.l!==null?l(t).m.push(e):a(()=>{const n=u(e);if(typeof n=="function")return n})}function l(e){var n=e.l;return n.u??(n.u={a:[],b:[],m:[]})}export{f as o};

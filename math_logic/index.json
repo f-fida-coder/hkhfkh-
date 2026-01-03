@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "game_id": "plinko-svelte-v1",
+    "rtp": 0.99,
+    "house_edge": 0.01,
+    "max_win": 50000,
+    "currency": "USD",
+    "provider": "Stake Engine compliance"
+  },
+  "modes": [
+    {
+      "name": "LOW-8",
+      "cost": 1.0,
+      "events": "events/LOW-8.jsonl.zst",
+      "weights": "weights/LOW-8.csv",
+      "rtp": 0.99,
+      "max_win": 5.6
+    },
+    {
+      "name": "MEDIUM-8",
+      "cost": 1.0,
+      "events": "events/MEDIUM-8.jsonl.zst",
+      "weights": "weights/MEDIUM-8.csv",
+      "rtp": 0.99,
+      "max_win": 13
+    },
+    {
+      "name": "HIGH-8",
+      "cost": 1.0,
+      "events": "events/HIGH-8.jsonl.zst",
+      "weights": "weights/HIGH-8.csv",
+      "rtp": 0.99,
+      "max_win": 29
+    },
+    {
+      "name": "DEGEN-8",
+      "cost": 1.0,
+      "events": "events/DEGEN-8.jsonl.zst",
+      "weights": "weights/DEGEN-8.csv",
+      "rtp": 0.99,
+      "max_win": 29
+    },
+    {
+      "name": "LOW-9",
+      "cost": 1.0,
+      "events": "events/LOW-9.jsonl.zst",
+      "weights": "weights/LOW-9.csv",
+      "rtp": 0.99,
+      "max_win": 5.6
+    },
+    {
+      "name": "MEDIUM-9",
+      "cost": 1.0,
+      "events": "events/MEDIUM-9.jsonl.zst",
+      "weights": "weights/MEDIUM-9.csv",
+      "rtp": 0.99,
+      "max_win": 18
+    },
+    {
+      "name": "HIGH-9",
+      "cost": 1.0,
+      "events": "events/HIGH-9.jsonl.zst",
+      "weights": "weights/HIGH-9.csv",
+      "rtp": 0.99,
+      "max_win": 43
+    },
+    {
+      "name": "DEGEN-9",
+      "cost": 1.0,
+      "events": "events/DEGEN-9.jsonl.zst",
+      "weights": "weights/DEGEN-9.csv",
+      "rtp": 0.99,
+      "max_win": 43
+    },
+    {
+      "name": "LOW-10",
+      "cost": 1.0,
+      "events": "events/LOW-10.jsonl.zst",
+      "weights": "weights/LOW-10.csv",
+      "rtp": 0.99,
+      "max_win": 8.9
+    },
+    {
+      "name": "MEDIUM-10",
+      "cost": 1.0,
+      "events": "events/MEDIUM-10.jsonl.zst",
+      "weights": "weights/MEDIUM-10.csv",
+      "rtp": 0.99,
+      "max_win": 22
+    },
+    {
+      "name": "HIGH-10",
+      "cost": 1.0,
+      "events": "events/HIGH-10.jsonl.zst",
+      "weights": "weights/HIGH-10.csv",
+      "rtp": 0.99,
+      "max_win": 76
+    },
+    {
+      "name": "DEGEN-10",
+      "cost": 1.0,
+      "events": "events/DEGEN-10.jsonl.zst",
+      "weights": "weights/DEGEN-10.csv",
+      "rtp": 0.99,
+      "max_win": 76
+    },
+    {
+      "name": "LOW-11",
+      "cost": 1.0,
+      "events": "events/LOW-11.jsonl.zst",
+      "weights": "weights/LOW-11.csv",
+      "rtp": 0.99,
+      "max_win": 8.4
+    },
+    {
+      "name": "MEDIUM-11",
+      "cost": 1.0,
+      "events": "events/MEDIUM-11.jsonl.zst",
+      "weights": "weights/MEDIUM-11.csv",
+      "rtp": 0.99,
+      "max_win": 24
+    },
+    {
+      "name": "HIGH-11",
+      "cost": 1.0,
+      "events": "events/HIGH-11.jsonl.zst",
+      "weights": "weights/HIGH-11.csv",
+      "rtp": 0.99,
+      "max_win": 120
+    },
+    {
+      "name": "DEGEN-11",
+      "cost": 1.0,
+      "events": "events/DEGEN-11.jsonl.zst",
+      "weights": "weights/DEGEN-11.csv",
+      "rtp": 0.99,
+      "max_win": 120
+    },
+    {
+      "name": "LOW-12",
+      "cost": 1.0,
+      "events": "events/LOW-12.jsonl.zst",
+      "weights": "weights/LOW-12.csv",
+      "rtp": 0.99,
+      "max_win": 10
+    },
+    {
+      "name": "MEDIUM-12",
+      "cost": 1.0,
+      "events": "events/MEDIUM-12.jsonl.zst",
+      "weights": "weights/MEDIUM-12.csv",
+      "rtp": 0.99,
+      "max_win": 33
+    },
+    {
+      "name": "HIGH-12",
+      "cost": 1.0,
+      "events": "events/HIGH-12.jsonl.zst",
+      "weights": "weights/HIGH-12.csv",
+      "rtp": 0.99,
+      "max_win": 170
+    },
+    {
+      "name": "DEGEN-12",
+      "cost": 1.0,
+      "events": "events/DEGEN-12.jsonl.zst",
+      "weights": "weights/DEGEN-12.csv",
+      "rtp": 0.99,
+      "max_win": 170
+    },
+    {
+      "name": "LOW-13",
+      "cost": 1.0,
+      "events": "events/LOW-13.jsonl.zst",
+      "weights": "weights/LOW-13.csv",
+      "rtp": 0.99,
+      "max_win": 8.1
+    },
+    {
+      "name": "MEDIUM-13",
+      "cost": 1.0,
+      "events": "events/MEDIUM-13.jsonl.zst",
+      "weights": "weights/MEDIUM-13.csv",
+      "rtp": 0.99,
+      "max_win": 43
+    },
+    {
+      "name": "HIGH-13",
+      "cost": 1.0,
+      "events": "events/HIGH-13.jsonl.zst",
+      "weights": "weights/HIGH-13.csv",
+      "rtp": 0.99,
+      "max_win": 260
+    },
+    {
+      "name": "DEGEN-13",
+      "cost": 1.0,
+      "events": "events/DEGEN-13.jsonl.zst",
+      "weights": "weights/DEGEN-13.csv",
+      "rtp": 0.99,
+      "max_win": 260
+    },
+    {
+      "name": "LOW-14",
+      "cost": 1.0,
+      "events": "events/LOW-14.jsonl.zst",
+      "weights": "weights/LOW-14.csv",
+      "rtp": 0.99,
+      "max_win": 7.1
+    },
+    {
+      "name": "MEDIUM-14",
+      "cost": 1.0,
+      "events": "events/MEDIUM-14.jsonl.zst",
+      "weights": "weights/MEDIUM-14.csv",
+      "rtp": 0.99,
+      "max_win": 58
+    },
+    {
+      "name": "HIGH-14",
+      "cost": 1.0,
+      "events": "events/HIGH-14.jsonl.zst",
+      "weights": "weights/HIGH-14.csv",
+      "rtp": 0.99,
+      "max_win": 420
+    },
+    {
+      "name": "DEGEN-14",
+      "cost": 1.0,
+      "events": "events/DEGEN-14.jsonl.zst",
+      "weights": "weights/DEGEN-14.csv",
+      "rtp": 0.99,
+      "max_win": 420
+    },
+    {
+      "name": "LOW-15",
+      "cost": 1.0,
+      "events": "events/LOW-15.jsonl.zst",
+      "weights": "weights/LOW-15.csv",
+      "rtp": 0.99,
+      "max_win": 15
+    },
+    {
+      "name": "MEDIUM-15",
+      "cost": 1.0,
+      "events": "events/MEDIUM-15.jsonl.zst",
+      "weights": "weights/MEDIUM-15.csv",
+      "rtp": 0.99,
+      "max_win": 88
+    },
+    {
+      "name": "HIGH-15",
+      "cost": 1.0,
+      "events": "events/HIGH-15.jsonl.zst",
+      "weights": "weights/HIGH-15.csv",
+      "rtp": 0.99,
+      "max_win": 620
+    },
+    {
+      "name": "DEGEN-15",
+      "cost": 1.0,
+      "events": "events/DEGEN-15.jsonl.zst",
+      "weights": "weights/DEGEN-15.csv",
+      "rtp": 0.99,
+      "max_win": 620
+    },
+    {
+      "name": "LOW-16",
+      "cost": 1.0,
+      "events": "events/LOW-16.jsonl.zst",
+      "weights": "weights/LOW-16.csv",
+      "rtp": 0.99,
+      "max_win": 16
+    },
+    {
+      "name": "MEDIUM-16",
+      "cost": 1.0,
+      "events": "events/MEDIUM-16.jsonl.zst",
+      "weights": "weights/MEDIUM-16.csv",
+      "rtp": 0.99,
+      "max_win": 110
+    },
+    {
+      "name": "HIGH-16",
+      "cost": 1.0,
+      "events": "events/HIGH-16.jsonl.zst",
+      "weights": "weights/HIGH-16.csv",
+      "rtp": 0.99,
+      "max_win": 1000
+    },
+    {
+      "name": "DEGEN-16",
+      "cost": 1.0,
+      "events": "events/DEGEN-16.jsonl.zst",
+      "weights": "weights/DEGEN-16.csv",
+      "rtp": 0.99,
+      "max_win": 50000
+    }
+  ]
+}

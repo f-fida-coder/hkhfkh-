@@ -1,0 +1,6146 @@
+[
+    {
+        "id": 0,
+        "path": "1101000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 1,
+        "path": "1001010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 2,
+        "path": "1010010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 3,
+        "path": "0010011001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 4,
+        "path": "0001001111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 5,
+        "path": "1000010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 6,
+        "path": "1001001010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 7,
+        "path": "0100100101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 8,
+        "path": "0001110000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 9,
+        "path": "0100001001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 10,
+        "path": "0000110000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 11,
+        "path": "0010001100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 12,
+        "path": "1101010110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 13,
+        "path": "1001000110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 14,
+        "path": "1101100101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 15,
+        "path": "0111010011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 16,
+        "path": "1100101000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 17,
+        "path": "1011111111",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 18,
+        "path": "1101011000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 19,
+        "path": "0100010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 20,
+        "path": "1010010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 21,
+        "path": "1101111010",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 22,
+        "path": "1010011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 23,
+        "path": "0101100011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 24,
+        "path": "1000011111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 25,
+        "path": "1110110001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 26,
+        "path": "1010110100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 27,
+        "path": "1111100111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 28,
+        "path": "0101001000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 29,
+        "path": "1011000101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 30,
+        "path": "1101100100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 31,
+        "path": "0000000010",
+        "binIndex": 1,
+        "weight": 1
+    },
+    {
+        "id": 32,
+        "path": "1000011111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 33,
+        "path": "0111011101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 34,
+        "path": "1010010010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 35,
+        "path": "1011010110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 36,
+        "path": "0111010101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 37,
+        "path": "0010111110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 38,
+        "path": "1100111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 39,
+        "path": "1101001001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 40,
+        "path": "0010111000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 41,
+        "path": "1100010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 42,
+        "path": "1100010000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 43,
+        "path": "0111010101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 44,
+        "path": "0011001110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 45,
+        "path": "1011110011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 46,
+        "path": "1001001010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 47,
+        "path": "0011110000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 48,
+        "path": "0110000111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 49,
+        "path": "0010100101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 50,
+        "path": "0001011001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 51,
+        "path": "1111111010",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 52,
+        "path": "1101111000",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 53,
+        "path": "1000001000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 54,
+        "path": "1001001000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 55,
+        "path": "1010011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 56,
+        "path": "0111100101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 57,
+        "path": "0111001101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 58,
+        "path": "1000011110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 59,
+        "path": "0111001110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 60,
+        "path": "0011011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 61,
+        "path": "0101101011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 62,
+        "path": "1000100101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 63,
+        "path": "0000101011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 64,
+        "path": "0101111001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 65,
+        "path": "1100010010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 66,
+        "path": "1001101000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 67,
+        "path": "0001010100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 68,
+        "path": "1010111101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 69,
+        "path": "1101111111",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 70,
+        "path": "1110101110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 71,
+        "path": "1011111000",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 72,
+        "path": "1111010001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 73,
+        "path": "0010111100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 74,
+        "path": "0011100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 75,
+        "path": "0000010001",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 76,
+        "path": "1110000010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 77,
+        "path": "1101111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 78,
+        "path": "0100101100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 79,
+        "path": "0111011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 80,
+        "path": "1100000010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 81,
+        "path": "1110100001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 82,
+        "path": "0110011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 83,
+        "path": "1110000101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 84,
+        "path": "1100100000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 85,
+        "path": "1110100011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 86,
+        "path": "1001111101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 87,
+        "path": "1010010000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 88,
+        "path": "0000010000",
+        "binIndex": 1,
+        "weight": 1
+    },
+    {
+        "id": 89,
+        "path": "1011000100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 90,
+        "path": "1111101101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 91,
+        "path": "0000000111",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 92,
+        "path": "0001010001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 93,
+        "path": "1111010101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 94,
+        "path": "1011111110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 95,
+        "path": "0011110111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 96,
+        "path": "0011010111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 97,
+        "path": "1010011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 98,
+        "path": "0000001111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 99,
+        "path": "1000100010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 100,
+        "path": "0110010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 101,
+        "path": "0101010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 102,
+        "path": "1001011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 103,
+        "path": "1010111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 104,
+        "path": "1100001100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 105,
+        "path": "0001001010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 106,
+        "path": "1100111001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 107,
+        "path": "1001011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 108,
+        "path": "1001111101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 109,
+        "path": "0101100100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 110,
+        "path": "1111001111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 111,
+        "path": "1101001010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 112,
+        "path": "1001011011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 113,
+        "path": "1101010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 114,
+        "path": "0000110011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 115,
+        "path": "0000011011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 116,
+        "path": "1000000111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 117,
+        "path": "0111101010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 118,
+        "path": "0100111101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 119,
+        "path": "0111100011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 120,
+        "path": "0111001101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 121,
+        "path": "1011011101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 122,
+        "path": "1010111111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 123,
+        "path": "0001000111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 124,
+        "path": "1111010101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 125,
+        "path": "0111110011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 126,
+        "path": "0001110100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 127,
+        "path": "0101001111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 128,
+        "path": "0101101001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 129,
+        "path": "0000010111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 130,
+        "path": "0101100111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 131,
+        "path": "1010001111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 132,
+        "path": "0010111111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 133,
+        "path": "0110101011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 134,
+        "path": "1011110010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 135,
+        "path": "1110000111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 136,
+        "path": "0110010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 137,
+        "path": "1010110000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 138,
+        "path": "1011110000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 139,
+        "path": "1001010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 140,
+        "path": "0110010000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 141,
+        "path": "0100111010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 142,
+        "path": "0011111110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 143,
+        "path": "1011011100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 144,
+        "path": "0000001110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 145,
+        "path": "1010001110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 146,
+        "path": "1100001011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 147,
+        "path": "1010111110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 148,
+        "path": "0011100100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 149,
+        "path": "0001010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 150,
+        "path": "0001100001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 151,
+        "path": "1100110111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 152,
+        "path": "1100110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 153,
+        "path": "0010111110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 154,
+        "path": "1001000011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 155,
+        "path": "0101001111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 156,
+        "path": "0100011100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 157,
+        "path": "1001101001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 158,
+        "path": "0101111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 159,
+        "path": "0101111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 160,
+        "path": "0110010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 161,
+        "path": "1101110110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 162,
+        "path": "0111001001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 163,
+        "path": "1001111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 164,
+        "path": "0010011000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 165,
+        "path": "1111001110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 166,
+        "path": "0111010101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 167,
+        "path": "0110001000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 168,
+        "path": "0100010001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 169,
+        "path": "1000101000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 170,
+        "path": "1110101101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 171,
+        "path": "1011011101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 172,
+        "path": "1101001011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 173,
+        "path": "0010110011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 174,
+        "path": "1001011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 175,
+        "path": "0001111100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 176,
+        "path": "1100111111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 177,
+        "path": "1101000101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 178,
+        "path": "1101100001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 179,
+        "path": "0101101000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 180,
+        "path": "1011000010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 181,
+        "path": "1010101001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 182,
+        "path": "0000001001",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 183,
+        "path": "1100100110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 184,
+        "path": "1011011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 185,
+        "path": "0110111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 186,
+        "path": "1100101010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 187,
+        "path": "0000011100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 188,
+        "path": "0011101011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 189,
+        "path": "0000001110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 190,
+        "path": "0111011101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 191,
+        "path": "0110111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 192,
+        "path": "1110011011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 193,
+        "path": "0000111101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 194,
+        "path": "0100000110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 195,
+        "path": "0010110111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 196,
+        "path": "1011011100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 197,
+        "path": "1101001110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 198,
+        "path": "0000011110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 199,
+        "path": "1101011001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 200,
+        "path": "0111100101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 201,
+        "path": "1100100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 202,
+        "path": "0100010111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 203,
+        "path": "0001000011",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 204,
+        "path": "0110110101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 205,
+        "path": "1110110001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 206,
+        "path": "0101011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 207,
+        "path": "0011011000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 208,
+        "path": "0101011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 209,
+        "path": "0001101001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 210,
+        "path": "1111101101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 211,
+        "path": "1000010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 212,
+        "path": "0011110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 213,
+        "path": "1110101100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 214,
+        "path": "1110110110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 215,
+        "path": "1000100001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 216,
+        "path": "1011011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 217,
+        "path": "1111110000",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 218,
+        "path": "0010010000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 219,
+        "path": "0100011100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 220,
+        "path": "1100010111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 221,
+        "path": "1101000100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 222,
+        "path": "1111000100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 223,
+        "path": "0111111111",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 224,
+        "path": "0000111010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 225,
+        "path": "0001101000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 226,
+        "path": "0100101110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 227,
+        "path": "1001010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 228,
+        "path": "1011010000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 229,
+        "path": "1100100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 230,
+        "path": "0000000000",
+        "binIndex": 0,
+        "weight": 1
+    },
+    {
+        "id": 231,
+        "path": "0010011000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 232,
+        "path": "1111111111",
+        "binIndex": 10,
+        "weight": 1
+    },
+    {
+        "id": 233,
+        "path": "0111001000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 234,
+        "path": "1010010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 235,
+        "path": "1110001100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 236,
+        "path": "0100110000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 237,
+        "path": "0001011100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 238,
+        "path": "1100010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 239,
+        "path": "0000111100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 240,
+        "path": "0111011111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 241,
+        "path": "1011100010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 242,
+        "path": "1011110101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 243,
+        "path": "1010011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 244,
+        "path": "0101100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 245,
+        "path": "0010010001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 246,
+        "path": "1010010010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 247,
+        "path": "0000001000",
+        "binIndex": 1,
+        "weight": 1
+    },
+    {
+        "id": 248,
+        "path": "1100000101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 249,
+        "path": "1001010000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 250,
+        "path": "0011011110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 251,
+        "path": "1000100111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 252,
+        "path": "0101110110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 253,
+        "path": "1000010101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 254,
+        "path": "1001111111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 255,
+        "path": "0010000101",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 256,
+        "path": "0000010100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 257,
+        "path": "1010100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 258,
+        "path": "1010010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 259,
+        "path": "0000011110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 260,
+        "path": "0001100111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 261,
+        "path": "0010011000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 262,
+        "path": "1000101000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 263,
+        "path": "1110110101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 264,
+        "path": "1001001010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 265,
+        "path": "1000000001",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 266,
+        "path": "0111110101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 267,
+        "path": "0010100100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 268,
+        "path": "1101011111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 269,
+        "path": "0011110110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 270,
+        "path": "1101101001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 271,
+        "path": "1011100100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 272,
+        "path": "1111110011",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 273,
+        "path": "1101111110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 274,
+        "path": "0001011000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 275,
+        "path": "1010110110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 276,
+        "path": "1110010110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 277,
+        "path": "0000001111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 278,
+        "path": "0011010111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 279,
+        "path": "0000011110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 280,
+        "path": "1000100000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 281,
+        "path": "0011011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 282,
+        "path": "1001111111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 283,
+        "path": "0010011000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 284,
+        "path": "0100001011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 285,
+        "path": "0001101011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 286,
+        "path": "1011111011",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 287,
+        "path": "0111111101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 288,
+        "path": "1110011101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 289,
+        "path": "1101111110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 290,
+        "path": "1011001001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 291,
+        "path": "1010011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 292,
+        "path": "0100011100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 293,
+        "path": "0000110011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 294,
+        "path": "1100010000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 295,
+        "path": "0101100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 296,
+        "path": "1101111011",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 297,
+        "path": "1001011111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 298,
+        "path": "0111001001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 299,
+        "path": "0010110011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 300,
+        "path": "0101011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 301,
+        "path": "1000010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 302,
+        "path": "0010011110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 303,
+        "path": "0010001111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 304,
+        "path": "1011001100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 305,
+        "path": "1010101011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 306,
+        "path": "0101110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 307,
+        "path": "1111100100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 308,
+        "path": "0000110100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 309,
+        "path": "0010010010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 310,
+        "path": "1001010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 311,
+        "path": "0010010100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 312,
+        "path": "0010101111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 313,
+        "path": "1001010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 314,
+        "path": "0110100000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 315,
+        "path": "0000000110",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 316,
+        "path": "0101110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 317,
+        "path": "1101011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 318,
+        "path": "1011100110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 319,
+        "path": "1110101100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 320,
+        "path": "1010010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 321,
+        "path": "0001001100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 322,
+        "path": "1000001001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 323,
+        "path": "0111111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 324,
+        "path": "1101101110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 325,
+        "path": "0010111011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 326,
+        "path": "0110101000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 327,
+        "path": "0000110000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 328,
+        "path": "0000101101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 329,
+        "path": "0110011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 330,
+        "path": "0010110100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 331,
+        "path": "1111101101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 332,
+        "path": "1010011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 333,
+        "path": "1011010010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 334,
+        "path": "1101000001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 335,
+        "path": "0110000100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 336,
+        "path": "1001100100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 337,
+        "path": "0100111100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 338,
+        "path": "1001110000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 339,
+        "path": "1011001000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 340,
+        "path": "1010010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 341,
+        "path": "1000100001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 342,
+        "path": "1111110010",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 343,
+        "path": "0101101111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 344,
+        "path": "0010000111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 345,
+        "path": "1110001000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 346,
+        "path": "0111101111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 347,
+        "path": "0101110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 348,
+        "path": "0110000000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 349,
+        "path": "1010011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 350,
+        "path": "0000000100",
+        "binIndex": 1,
+        "weight": 1
+    },
+    {
+        "id": 351,
+        "path": "0000101000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 352,
+        "path": "0010011111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 353,
+        "path": "1001011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 354,
+        "path": "1100000001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 355,
+        "path": "0010001010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 356,
+        "path": "1101101010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 357,
+        "path": "1101011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 358,
+        "path": "1111001000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 359,
+        "path": "1001101010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 360,
+        "path": "1111101110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 361,
+        "path": "0011011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 362,
+        "path": "1101011101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 363,
+        "path": "0101111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 364,
+        "path": "1001101101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 365,
+        "path": "0101000010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 366,
+        "path": "0100100010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 367,
+        "path": "0001010010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 368,
+        "path": "0100011000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 369,
+        "path": "1101010110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 370,
+        "path": "0101011000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 371,
+        "path": "0010000010",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 372,
+        "path": "0010001010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 373,
+        "path": "1010011000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 374,
+        "path": "0011010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 375,
+        "path": "0010111110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 376,
+        "path": "0110111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 377,
+        "path": "0000111000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 378,
+        "path": "0100000011",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 379,
+        "path": "1111111110",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 380,
+        "path": "1100100000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 381,
+        "path": "1101001110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 382,
+        "path": "1010011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 383,
+        "path": "0010101001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 384,
+        "path": "1110001000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 385,
+        "path": "0000010111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 386,
+        "path": "0110110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 387,
+        "path": "1111011110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 388,
+        "path": "0001100011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 389,
+        "path": "0101010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 390,
+        "path": "1110011100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 391,
+        "path": "1011111110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 392,
+        "path": "0111001100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 393,
+        "path": "0000010110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 394,
+        "path": "0010010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 395,
+        "path": "0000111001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 396,
+        "path": "0011111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 397,
+        "path": "0001100100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 398,
+        "path": "1111001000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 399,
+        "path": "1100011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 400,
+        "path": "0111101101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 401,
+        "path": "0111110101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 402,
+        "path": "1010100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 403,
+        "path": "1101010100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 404,
+        "path": "0001101111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 405,
+        "path": "0101010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 406,
+        "path": "1011111101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 407,
+        "path": "1010011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 408,
+        "path": "1101010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 409,
+        "path": "0001001010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 410,
+        "path": "1101110000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 411,
+        "path": "1111001100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 412,
+        "path": "1011100000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 413,
+        "path": "1001001110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 414,
+        "path": "0001111101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 415,
+        "path": "1111101100",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 416,
+        "path": "1011010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 417,
+        "path": "0001001101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 418,
+        "path": "0100011101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 419,
+        "path": "0000110101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 420,
+        "path": "1010101001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 421,
+        "path": "0010000101",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 422,
+        "path": "0111000010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 423,
+        "path": "0111110110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 424,
+        "path": "1110010101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 425,
+        "path": "1111000011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 426,
+        "path": "1011111110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 427,
+        "path": "1101010100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 428,
+        "path": "1000110010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 429,
+        "path": "1011101001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 430,
+        "path": "1100011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 431,
+        "path": "0101111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 432,
+        "path": "1100011011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 433,
+        "path": "0101100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 434,
+        "path": "0101010000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 435,
+        "path": "0110100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 436,
+        "path": "0000110011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 437,
+        "path": "1000101011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 438,
+        "path": "0110000100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 439,
+        "path": "0100011010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 440,
+        "path": "0100101011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 441,
+        "path": "1111011001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 442,
+        "path": "0010110010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 443,
+        "path": "1101000111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 444,
+        "path": "0111000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 445,
+        "path": "1110010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 446,
+        "path": "0100001101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 447,
+        "path": "0101100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 448,
+        "path": "0101010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 449,
+        "path": "1101000100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 450,
+        "path": "0001001011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 451,
+        "path": "1000010100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 452,
+        "path": "0100000010",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 453,
+        "path": "0101000011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 454,
+        "path": "1010110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 455,
+        "path": "0111100110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 456,
+        "path": "0110010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 457,
+        "path": "0111000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 458,
+        "path": "1011011100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 459,
+        "path": "0101100111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 460,
+        "path": "1100001110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 461,
+        "path": "1100110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 462,
+        "path": "0111101100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 463,
+        "path": "0000011111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 464,
+        "path": "1001001100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 465,
+        "path": "1100011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 466,
+        "path": "1110010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 467,
+        "path": "1011100000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 468,
+        "path": "1100010011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 469,
+        "path": "0101111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 470,
+        "path": "1111001011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 471,
+        "path": "0110111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 472,
+        "path": "0101100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 473,
+        "path": "1010110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 474,
+        "path": "0011011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 475,
+        "path": "0100110111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 476,
+        "path": "1110010000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 477,
+        "path": "1101001100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 478,
+        "path": "1011000001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 479,
+        "path": "0101010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 480,
+        "path": "1001111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 481,
+        "path": "1011101010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 482,
+        "path": "0110000010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 483,
+        "path": "1101111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 484,
+        "path": "1000110001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 485,
+        "path": "0111001011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 486,
+        "path": "1111010110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 487,
+        "path": "0110000000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 488,
+        "path": "1011110110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 489,
+        "path": "0001011110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 490,
+        "path": "1011111110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 491,
+        "path": "0010011010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 492,
+        "path": "1101100110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 493,
+        "path": "1111000010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 494,
+        "path": "1010001110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 495,
+        "path": "1100111111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 496,
+        "path": "1111100010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 497,
+        "path": "0110100100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 498,
+        "path": "1001010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 499,
+        "path": "0111010001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 500,
+        "path": "1110001100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 501,
+        "path": "0000110100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 502,
+        "path": "1011010001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 503,
+        "path": "0010110101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 504,
+        "path": "1110100000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 505,
+        "path": "0110000100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 506,
+        "path": "1101010110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 507,
+        "path": "1110001101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 508,
+        "path": "1110110001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 509,
+        "path": "1000000101",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 510,
+        "path": "0110111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 511,
+        "path": "0001011001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 512,
+        "path": "0001100100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 513,
+        "path": "0000101001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 514,
+        "path": "1000100010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 515,
+        "path": "1011111100",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 516,
+        "path": "1011001011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 517,
+        "path": "0101111110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 518,
+        "path": "1010101111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 519,
+        "path": "0110010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 520,
+        "path": "0100010110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 521,
+        "path": "1000101101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 522,
+        "path": "0110111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 523,
+        "path": "0011010111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 524,
+        "path": "1001010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 525,
+        "path": "1110110110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 526,
+        "path": "1101100100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 527,
+        "path": "0011010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 528,
+        "path": "0010001000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 529,
+        "path": "0101001000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 530,
+        "path": "1011101000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 531,
+        "path": "1111110010",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 532,
+        "path": "0101000111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 533,
+        "path": "0110111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 534,
+        "path": "1000110000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 535,
+        "path": "0000011010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 536,
+        "path": "0110000011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 537,
+        "path": "1101011011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 538,
+        "path": "1001100101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 539,
+        "path": "0000101111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 540,
+        "path": "1110100000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 541,
+        "path": "0000000100",
+        "binIndex": 1,
+        "weight": 1
+    },
+    {
+        "id": 542,
+        "path": "0010001010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 543,
+        "path": "0111011011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 544,
+        "path": "0111001110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 545,
+        "path": "1101111010",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 546,
+        "path": "1110110001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 547,
+        "path": "1000011101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 548,
+        "path": "0001100011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 549,
+        "path": "1101101010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 550,
+        "path": "0101100110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 551,
+        "path": "1011111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 552,
+        "path": "0001011010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 553,
+        "path": "1110110101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 554,
+        "path": "0000010010",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 555,
+        "path": "1100001100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 556,
+        "path": "0011111110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 557,
+        "path": "1110010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 558,
+        "path": "1011000100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 559,
+        "path": "0000110101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 560,
+        "path": "0011010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 561,
+        "path": "1001111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 562,
+        "path": "1111001010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 563,
+        "path": "1111110110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 564,
+        "path": "1000101010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 565,
+        "path": "0101000011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 566,
+        "path": "1011000101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 567,
+        "path": "1100010010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 568,
+        "path": "0110001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 569,
+        "path": "1110111101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 570,
+        "path": "1110000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 571,
+        "path": "1110000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 572,
+        "path": "1101001010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 573,
+        "path": "1001110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 574,
+        "path": "0001111010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 575,
+        "path": "0110100100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 576,
+        "path": "0100111010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 577,
+        "path": "0100110100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 578,
+        "path": "1110101100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 579,
+        "path": "0110001100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 580,
+        "path": "1101100100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 581,
+        "path": "1000001010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 582,
+        "path": "0001001010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 583,
+        "path": "0000100010",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 584,
+        "path": "1001111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 585,
+        "path": "0100001001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 586,
+        "path": "1011101111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 587,
+        "path": "1001101111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 588,
+        "path": "1001101110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 589,
+        "path": "1001110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 590,
+        "path": "1101011011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 591,
+        "path": "0010011011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 592,
+        "path": "1001001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 593,
+        "path": "0000111001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 594,
+        "path": "0001111100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 595,
+        "path": "1100001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 596,
+        "path": "0101100000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 597,
+        "path": "0110000110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 598,
+        "path": "1101001001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 599,
+        "path": "0011100100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 600,
+        "path": "0101001011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 601,
+        "path": "1100001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 602,
+        "path": "0011100011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 603,
+        "path": "0110000001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 604,
+        "path": "1010001011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 605,
+        "path": "0111101111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 606,
+        "path": "0011101101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 607,
+        "path": "1101100100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 608,
+        "path": "1111000111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 609,
+        "path": "0111000100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 610,
+        "path": "0110010011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 611,
+        "path": "1010001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 612,
+        "path": "1010100011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 613,
+        "path": "1110101011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 614,
+        "path": "0111001101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 615,
+        "path": "1100000001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 616,
+        "path": "0000100110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 617,
+        "path": "1000000100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 618,
+        "path": "0101101001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 619,
+        "path": "0110011111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 620,
+        "path": "0001100100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 621,
+        "path": "0101110000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 622,
+        "path": "0100100011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 623,
+        "path": "0011010011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 624,
+        "path": "0011110111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 625,
+        "path": "0101001000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 626,
+        "path": "1000100110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 627,
+        "path": "1000100000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 628,
+        "path": "1100000010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 629,
+        "path": "1110011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 630,
+        "path": "1110111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 631,
+        "path": "0001000001",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 632,
+        "path": "1111110000",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 633,
+        "path": "0001111100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 634,
+        "path": "0111011101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 635,
+        "path": "0101110100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 636,
+        "path": "0111111010",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 637,
+        "path": "1000100101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 638,
+        "path": "0111001110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 639,
+        "path": "1000110001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 640,
+        "path": "1101011110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 641,
+        "path": "0101001011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 642,
+        "path": "0001010110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 643,
+        "path": "0110010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 644,
+        "path": "1010101111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 645,
+        "path": "0001001111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 646,
+        "path": "0110111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 647,
+        "path": "0110100110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 648,
+        "path": "0000110000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 649,
+        "path": "1010000001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 650,
+        "path": "0100110011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 651,
+        "path": "1011000101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 652,
+        "path": "0111110111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 653,
+        "path": "1001101001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 654,
+        "path": "1001011011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 655,
+        "path": "0011000010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 656,
+        "path": "0100001110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 657,
+        "path": "1001000000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 658,
+        "path": "1010000101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 659,
+        "path": "0100100011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 660,
+        "path": "1001000011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 661,
+        "path": "0101000101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 662,
+        "path": "1011010011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 663,
+        "path": "0100111001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 664,
+        "path": "1001001111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 665,
+        "path": "0001101011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 666,
+        "path": "0110010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 667,
+        "path": "1111001101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 668,
+        "path": "1000110000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 669,
+        "path": "0011011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 670,
+        "path": "1111001001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 671,
+        "path": "0101010111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 672,
+        "path": "1100100111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 673,
+        "path": "1100011011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 674,
+        "path": "0111101000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 675,
+        "path": "0011110110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 676,
+        "path": "1000101100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 677,
+        "path": "0110011110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 678,
+        "path": "1111111011",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 679,
+        "path": "0101011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 680,
+        "path": "1101001101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 681,
+        "path": "0100110110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 682,
+        "path": "1110100010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 683,
+        "path": "0000010101",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 684,
+        "path": "1101101110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 685,
+        "path": "0010010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 686,
+        "path": "1110010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 687,
+        "path": "0101111110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 688,
+        "path": "1100101011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 689,
+        "path": "0011010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 690,
+        "path": "0001010001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 691,
+        "path": "0010010001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 692,
+        "path": "1000110000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 693,
+        "path": "1101011111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 694,
+        "path": "1001010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 695,
+        "path": "0111110001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 696,
+        "path": "1100000110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 697,
+        "path": "1111110101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 698,
+        "path": "1000011110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 699,
+        "path": "1011000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 700,
+        "path": "1110110101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 701,
+        "path": "0110011011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 702,
+        "path": "1011000001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 703,
+        "path": "0100000000",
+        "binIndex": 1,
+        "weight": 1
+    },
+    {
+        "id": 704,
+        "path": "0010111000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 705,
+        "path": "1011011000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 706,
+        "path": "0111001100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 707,
+        "path": "1101101101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 708,
+        "path": "1000101110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 709,
+        "path": "1010100000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 710,
+        "path": "1011010111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 711,
+        "path": "1011001010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 712,
+        "path": "0001000010",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 713,
+        "path": "1110010001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 714,
+        "path": "0111100100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 715,
+        "path": "1010111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 716,
+        "path": "1100110100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 717,
+        "path": "1110010010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 718,
+        "path": "0000101011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 719,
+        "path": "0101110111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 720,
+        "path": "1001110111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 721,
+        "path": "0001100111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 722,
+        "path": "1101011110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 723,
+        "path": "0111011001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 724,
+        "path": "1100000110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 725,
+        "path": "0111000101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 726,
+        "path": "0001111000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 727,
+        "path": "0110100011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 728,
+        "path": "0111011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 729,
+        "path": "0101100110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 730,
+        "path": "1101000111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 731,
+        "path": "1111101111",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 732,
+        "path": "1101100010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 733,
+        "path": "1111100001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 734,
+        "path": "1010101111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 735,
+        "path": "1001100000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 736,
+        "path": "0101010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 737,
+        "path": "0101001010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 738,
+        "path": "1001010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 739,
+        "path": "1000111010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 740,
+        "path": "0011110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 741,
+        "path": "1100111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 742,
+        "path": "1110101000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 743,
+        "path": "0110100101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 744,
+        "path": "0111101111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 745,
+        "path": "0010110111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 746,
+        "path": "1101100110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 747,
+        "path": "1110110010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 748,
+        "path": "0000011100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 749,
+        "path": "0100010110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 750,
+        "path": "1010000000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 751,
+        "path": "0001000110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 752,
+        "path": "0000101100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 753,
+        "path": "1100011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 754,
+        "path": "0011001000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 755,
+        "path": "0011001100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 756,
+        "path": "0011000001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 757,
+        "path": "0000101111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 758,
+        "path": "1100000100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 759,
+        "path": "1110010011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 760,
+        "path": "1110111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 761,
+        "path": "1011100001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 762,
+        "path": "0110111011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 763,
+        "path": "0000011110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 764,
+        "path": "1011011000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 765,
+        "path": "1111000000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 766,
+        "path": "1100110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 767,
+        "path": "1010011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 768,
+        "path": "0110000100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 769,
+        "path": "0011010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 770,
+        "path": "0110111101",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 771,
+        "path": "1011100101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 772,
+        "path": "0100001001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 773,
+        "path": "1101111111",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 774,
+        "path": "0110110000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 775,
+        "path": "1001110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 776,
+        "path": "0011110100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 777,
+        "path": "1100100101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 778,
+        "path": "0110100100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 779,
+        "path": "1111000010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 780,
+        "path": "1111011001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 781,
+        "path": "0110011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 782,
+        "path": "1011110011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 783,
+        "path": "1100000110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 784,
+        "path": "1111111100",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 785,
+        "path": "0000000000",
+        "binIndex": 0,
+        "weight": 1
+    },
+    {
+        "id": 786,
+        "path": "1010011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 787,
+        "path": "0000000011",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 788,
+        "path": "1100010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 789,
+        "path": "1011111111",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 790,
+        "path": "0011010111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 791,
+        "path": "0110011110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 792,
+        "path": "1100000011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 793,
+        "path": "0110001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 794,
+        "path": "0000100111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 795,
+        "path": "1000000100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 796,
+        "path": "0011110110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 797,
+        "path": "1100110110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 798,
+        "path": "1110000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 799,
+        "path": "0000100100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 800,
+        "path": "0101000001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 801,
+        "path": "0011101000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 802,
+        "path": "0010101100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 803,
+        "path": "1011010010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 804,
+        "path": "0001011101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 805,
+        "path": "0001011011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 806,
+        "path": "1000000010",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 807,
+        "path": "1111110000",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 808,
+        "path": "1111111100",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 809,
+        "path": "1111001000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 810,
+        "path": "1010101000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 811,
+        "path": "0111101001",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 812,
+        "path": "0000100000",
+        "binIndex": 1,
+        "weight": 1
+    },
+    {
+        "id": 813,
+        "path": "1010000101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 814,
+        "path": "0100001110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 815,
+        "path": "0111011111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 816,
+        "path": "0100010010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 817,
+        "path": "1101110111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 818,
+        "path": "0110100111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 819,
+        "path": "0111010100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 820,
+        "path": "1011011110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 821,
+        "path": "0100010101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 822,
+        "path": "1000011010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 823,
+        "path": "1001101101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 824,
+        "path": "1001000010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 825,
+        "path": "0101001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 826,
+        "path": "0100010100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 827,
+        "path": "0101011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 828,
+        "path": "0111111111",
+        "binIndex": 9,
+        "weight": 1
+    },
+    {
+        "id": 829,
+        "path": "0000001110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 830,
+        "path": "0000100001",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 831,
+        "path": "0000001100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 832,
+        "path": "1110011000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 833,
+        "path": "0100111111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 834,
+        "path": "0001110110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 835,
+        "path": "0110100111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 836,
+        "path": "0101100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 837,
+        "path": "0010010100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 838,
+        "path": "1101110100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 839,
+        "path": "0001110111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 840,
+        "path": "1001001111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 841,
+        "path": "0011101101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 842,
+        "path": "0101000110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 843,
+        "path": "1000111010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 844,
+        "path": "0101001100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 845,
+        "path": "0110101100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 846,
+        "path": "0100101000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 847,
+        "path": "1101110010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 848,
+        "path": "0100110101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 849,
+        "path": "1000011100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 850,
+        "path": "1001010111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 851,
+        "path": "0110100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 852,
+        "path": "1101100111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 853,
+        "path": "0001110100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 854,
+        "path": "0001111111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 855,
+        "path": "0010000100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 856,
+        "path": "1111100111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 857,
+        "path": "0101110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 858,
+        "path": "0000100001",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 859,
+        "path": "1110110000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 860,
+        "path": "0110011111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 861,
+        "path": "1111110110",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 862,
+        "path": "1100110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 863,
+        "path": "0011111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 864,
+        "path": "0111110011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 865,
+        "path": "0101111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 866,
+        "path": "1111110010",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 867,
+        "path": "1001011110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 868,
+        "path": "1010010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 869,
+        "path": "0011101011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 870,
+        "path": "0001001110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 871,
+        "path": "0010001000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 872,
+        "path": "0110010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 873,
+        "path": "1001001111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 874,
+        "path": "0000010110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 875,
+        "path": "1100011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 876,
+        "path": "0100001101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 877,
+        "path": "0100010110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 878,
+        "path": "0000101110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 879,
+        "path": "1000100001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 880,
+        "path": "0101001111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 881,
+        "path": "0001111101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 882,
+        "path": "1011101011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 883,
+        "path": "0100011011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 884,
+        "path": "0110010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 885,
+        "path": "1100110010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 886,
+        "path": "1011111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 887,
+        "path": "0000111000",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 888,
+        "path": "0001101110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 889,
+        "path": "0000000011",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 890,
+        "path": "1001101011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 891,
+        "path": "1000100100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 892,
+        "path": "1010110111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 893,
+        "path": "0111110000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 894,
+        "path": "1100101001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 895,
+        "path": "1010100110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 896,
+        "path": "0101110000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 897,
+        "path": "0110111000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 898,
+        "path": "0110011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 899,
+        "path": "1101110011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 900,
+        "path": "1110111100",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 901,
+        "path": "1100110011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 902,
+        "path": "1011110100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 903,
+        "path": "0001001001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 904,
+        "path": "1100010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 905,
+        "path": "0011001011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 906,
+        "path": "0110100111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 907,
+        "path": "1010110100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 908,
+        "path": "1110000101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 909,
+        "path": "0010010011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 910,
+        "path": "0010000110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 911,
+        "path": "1011011010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 912,
+        "path": "1010000000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 913,
+        "path": "1101111010",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 914,
+        "path": "1100101111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 915,
+        "path": "0110001011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 916,
+        "path": "0100110111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 917,
+        "path": "1100001101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 918,
+        "path": "0101000000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 919,
+        "path": "0000100011",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 920,
+        "path": "0010110101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 921,
+        "path": "0110010101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 922,
+        "path": "1011110000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 923,
+        "path": "1000010010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 924,
+        "path": "1110010110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 925,
+        "path": "1001011011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 926,
+        "path": "1010011100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 927,
+        "path": "0100111111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 928,
+        "path": "0011110110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 929,
+        "path": "1001100110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 930,
+        "path": "0000110110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 931,
+        "path": "1000111011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 932,
+        "path": "0010101010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 933,
+        "path": "0001101001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 934,
+        "path": "0111100011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 935,
+        "path": "0100110011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 936,
+        "path": "0100100010",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 937,
+        "path": "1000101101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 938,
+        "path": "1000011100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 939,
+        "path": "1000001000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 940,
+        "path": "1111110101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 941,
+        "path": "0011000001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 942,
+        "path": "0001111111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 943,
+        "path": "0000101111",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 944,
+        "path": "0110101000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 945,
+        "path": "1110011000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 946,
+        "path": "0110101010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 947,
+        "path": "1010001011",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 948,
+        "path": "1110001001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 949,
+        "path": "1100001100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 950,
+        "path": "1010110101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 951,
+        "path": "1110001110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 952,
+        "path": "0111110011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 953,
+        "path": "0111101110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 954,
+        "path": "1101000110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 955,
+        "path": "0110010100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 956,
+        "path": "0010001100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 957,
+        "path": "1110111001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 958,
+        "path": "0111011100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 959,
+        "path": "1111001011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 960,
+        "path": "1000000110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 961,
+        "path": "1101011100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 962,
+        "path": "0110011010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 963,
+        "path": "0110010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 964,
+        "path": "1000110101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 965,
+        "path": "0110100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 966,
+        "path": "0011010010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 967,
+        "path": "0000100110",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 968,
+        "path": "0010101101",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 969,
+        "path": "0010110111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 970,
+        "path": "0010001101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 971,
+        "path": "1111001110",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 972,
+        "path": "0001000111",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 973,
+        "path": "1001111010",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 974,
+        "path": "1110000001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 975,
+        "path": "1001000110",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 976,
+        "path": "1000000100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 977,
+        "path": "0011111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 978,
+        "path": "0011011001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 979,
+        "path": "1001011101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 980,
+        "path": "0111111101",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 981,
+        "path": "1011110011",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 982,
+        "path": "0100110111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 983,
+        "path": "1001100010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 984,
+        "path": "1010100111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 985,
+        "path": "0111100010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 986,
+        "path": "1100101100",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 987,
+        "path": "0001101111",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 988,
+        "path": "1010010110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 989,
+        "path": "0000001100",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 990,
+        "path": "1100010001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 991,
+        "path": "1111110001",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 992,
+        "path": "0111110000",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 993,
+        "path": "1010000101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 994,
+        "path": "1000100011",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 995,
+        "path": "0110001001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 996,
+        "path": "0011110000",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 997,
+        "path": "0100100101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 998,
+        "path": "0100001000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 999,
+        "path": "0001110010",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 1000,
+        "path": "1111001100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1001,
+        "path": "0000110100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 1002,
+        "path": "1111110011",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 1003,
+        "path": "1101110100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1004,
+        "path": "1001000000",
+        "binIndex": 2,
+        "weight": 1
+    },
+    {
+        "id": 1005,
+        "path": "0110001110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 1006,
+        "path": "0001110100",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 1007,
+        "path": "0100111011",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1008,
+        "path": "0101101111",
+        "binIndex": 7,
+        "weight": 1
+    },
+    {
+        "id": 1009,
+        "path": "1010000100",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 1010,
+        "path": "1110001110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1011,
+        "path": "0111010101",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1012,
+        "path": "0011110001",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 1013,
+        "path": "0010111110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1014,
+        "path": "0011111111",
+        "binIndex": 8,
+        "weight": 1
+    },
+    {
+        "id": 1015,
+        "path": "0111100110",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1016,
+        "path": "1000010001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 1017,
+        "path": "1100000101",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 1018,
+        "path": "0001100001",
+        "binIndex": 3,
+        "weight": 1
+    },
+    {
+        "id": 1019,
+        "path": "0011100001",
+        "binIndex": 4,
+        "weight": 1
+    },
+    {
+        "id": 1020,
+        "path": "1100111100",
+        "binIndex": 6,
+        "weight": 1
+    },
+    {
+        "id": 1021,
+        "path": "1111000010",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 1022,
+        "path": "1000011110",
+        "binIndex": 5,
+        "weight": 1
+    },
+    {
+        "id": 1023,
+        "path": "1110011111",
+        "binIndex": 8,
+        "weight": 1
+    }
+]
